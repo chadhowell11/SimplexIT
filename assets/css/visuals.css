@@ -339,3 +339,10 @@
 .alt .work-detail{border-color:var(--line)}
 .work-detail .tenants{max-width:440px}
 .vis-ai{padding-top:70px}
+/* keep each platform's connector label on one shared line across columns */
+.plat{display:grid;grid-template-rows:subgrid;grid-row:span 4;row-gap:0}
+.plat-card{display:flex;flex-direction:column}
+.plat-card .pi{flex:1}
+.conn{align-self:start}
+.conn-label{align-self:start;white-space:nowrap}
+.plat .tenants{align-self:start}
