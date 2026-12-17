@@ -23,7 +23,7 @@ Shared styles are in `assets/css/site.css` and small behaviors (mobile menu, wor
 
 ## Before launch
 
-- Portfolio previews are CSS stand-ins. Swap in real screenshots of each site.
+- Portfolio screenshots in `assets/img/work/` were captured December 2026. Refresh them as the sites change.
 - The contact form opens the visitor's email app. Connect a form service (Formspree, Netlify Forms, or the SimplexIT CRM) to capture leads directly.
 - Personalize the About page bio and add a headshot.
 - Add analytics and a Google Business Profile link.

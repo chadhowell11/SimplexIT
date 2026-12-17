@@ -262,3 +262,5 @@ legend{font:600 14.5px var(--head);margin-bottom:8px;padding:0}
 .night a.work-card .tag,.night a.work-card .url{color:var(--accent-ink)}
 @media(max-width:900px){.stack-vis{height:min(115vw,520px)}.stack-vis .mock{width:82%}}
 .page-hero .wrap.split{display:grid}
+.mock.shot{background:#1b1f27;color:#fff}
+.mock.shot img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top}
