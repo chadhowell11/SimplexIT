@@ -403,3 +403,29 @@
 .tsite.ghost .ph{aspect-ratio:16/10;display:grid;place-items:center;font:800 40px var(--head);color:var(--pc);background:repeating-linear-gradient(45deg,#ffffff06 0 10px,transparent 10px 20px)}
 .tsite.ghost .live::before{background:var(--pc);box-shadow:none}
 .plats .tenants{gap:14px}
+
+/* header tagline */
+.brand-txt{display:flex;flex-direction:column}
+.brand-txt .nm b{font-weight:800}.brand-txt .nm span{font-weight:400}
+.brand-txt small{font:600 11px/1.2 var(--body);opacity:.7;margin-top:4px;letter-spacing:.01em}
+@media(max-width:420px){.brand-txt small{display:none}}
+/* hero: pick what you need / take it all */
+/* B: spectrum */
+.spec{background:linear-gradient(145deg,#1b2350,#2a3fae 60%,#2f54eb);border-radius:22px;padding:28px;position:relative}
+.spec-top{display:flex;justify-content:space-between;align-items:center;color:#fff;margin-bottom:18px;font:700 15px var(--head)}
+.spec-tog{display:flex;background:#ffffff1f;border-radius:999px;padding:4px;font-size:12.5px}
+.spec-tog span{padding:6px 12px;border-radius:999px}.spec-tog .on{background:#fff;color:#1b2350}
+.spec-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.spec-item{background:#fff;border-radius:14px;padding:16px;color:#151821;position:relative}
+.spec-item b{display:block;font:800 16px var(--head);margin:8px 0 4px}
+.spec-item p{margin:0;font-size:13px;color:#5b6272}
+.spec-item .icon{width:38px;height:38px;margin:0;background:#eef2ff;color:#2f54eb}
+.spec-item.on{outline:3px solid #f6b81a;box-shadow:0 0 0 8px #f6b81a33}
+.spec-item.on::after{content:"✓";position:absolute;top:12px;right:12px;width:24px;height:24px;border-radius:50%;background:#f6b81a;color:#151821;display:grid;place-items:center;font:800 13px var(--head)}
+.spec-bar{margin-top:18px;height:10px;border-radius:9px;background:linear-gradient(90deg,#8ea6ff,#fff)}
+.spec-lab{display:flex;justify-content:space-between;color:#dfe6ff;font:600 12px var(--body);margin-top:6px}
+.spec-tog button{border:0;background:none;color:inherit;font:inherit;cursor:pointer;padding:6px 12px;border-radius:999px}
+.spec-tog button.on{background:#fff;color:#1b2350}
+.spec-item{transition:outline-color .25s,box-shadow .25s}
+.spec-item:not(.on){outline:3px solid transparent}
+@media(max-width:560px){.spec{padding:18px}.spec-top{flex-direction:column;align-items:flex-start;gap:10px}}

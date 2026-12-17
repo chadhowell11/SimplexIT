@@ -67,3 +67,14 @@
     });
   }
 }
+
+// hero: pick what you need / take it all
+document.querySelectorAll('.spec').forEach(function(spec){
+  spec.querySelectorAll('.spec-tog button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var all=b.dataset.mode==='all';
+      spec.querySelectorAll('.spec-tog button').forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b);});
+      spec.querySelectorAll('.spec-item').forEach(function(it){it.classList.toggle('on',all||it.dataset.pick==='1');});
+    });
+  });
+});
