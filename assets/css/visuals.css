@@ -346,3 +346,31 @@
 .conn{align-self:start}
 .conn-label{align-self:start;white-space:nowrap}
 .plat .tenants{align-self:start}
+/* services: balanced rows */
+.svc-band{padding:clamp(56px,7vw,96px) 0;scroll-margin-top:72px}
+.svc-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.svc-top.flip .svc-art{order:-1}
+.svc-top .num{font:800 14px var(--head);color:var(--accent-ink);display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.svc-top .num .icon{margin:0;width:40px;height:40px}
+.svc-top .vis{min-height:380px;display:grid;align-content:center}
+.outcome{border-left:3px solid #22c55e;padding:2px 0 2px 16px;margin:4px 0 24px}
+.outcome small{display:block;font:700 13px var(--head);color:#16a34a}
+.outcome p{margin:0;font-size:17px}
+.svc-bottom{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;margin-top:clamp(32px,4vw,48px)}
+.svc-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px 26px}
+.svc-card h3{font-size:18px;margin-bottom:12px}
+.svc-card.inc .ticks{columns:2;column-gap:28px;margin:0}
+.svc-card.inc .ticks li{break-inside:avoid;font-size:15px}
+.svc-side{display:grid;gap:20px;align-content:start}
+.svc-card.aic{background:var(--sky);border-color:transparent}
+.svc-card.aic h3{color:var(--accent-ink)}
+.svc-card.aic p{margin:0;font-size:15px}
+.seen-card{display:flex;gap:14px;align-items:center;text-decoration:none;color:inherit;padding:14px;transition:transform .2s}
+.seen-card:hover{transform:translateY(-2px)}
+.seen-card img{width:120px;height:auto;flex:none;border-radius:10px;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.seen-card small{display:block;font:700 12px var(--head);color:var(--mute)}
+.seen-card b{display:block;font:700 16px var(--head);color:var(--accent-ink)}
+.seen-card span{font-size:13.5px;color:var(--mute)}
+@media(max-width:900px){.svc-top,.svc-bottom{grid-template-columns:minmax(0,1fr)}.svc-top.flip .svc-art{order:0}}
+@media(max-width:600px){.svc-card.inc .ticks{columns:1}}
+.toast:not(:has(.dot)){flex-direction:column;align-items:flex-start;gap:0}
