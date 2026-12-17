@@ -14,6 +14,28 @@
     grid.querySelectorAll('.work-card').forEach(c => { c.hidden = f !== 'all' && c.dataset.kind !== f; });
   }));
 
+
+  // Workstream explorer tabs
+  const tabs = [...document.querySelectorAll('.wsx-tab')];
+  const pick = t => {
+    tabs.forEach(x => {
+      const on = x === t;
+      x.setAttribute('aria-selected', on);
+      x.tabIndex = on ? 0 : -1;
+      document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+    });
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => pick(t));
+    t.addEventListener('keydown', e => {
+      const d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+      if (!d) return;
+      e.preventDefault();
+      const n = tabs[(i + d + tabs.length) % tabs.length];
+      pick(n); n.focus();
+    });
+  });
+
   // Contact form
   const form = document.getElementById('contact-form');
   if (form) {

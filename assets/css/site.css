@@ -1,9 +1,9 @@
 /* SimplexIT site styles */
 :root{
   color-scheme:light dark;
-  --bg:light-dark(#f7f6f2,#0e1014);
-  --panel:light-dark(#ffffff,#171a21);
-  --soft:light-dark(#eceae3,#1d2129);
+  --bg:light-dark(#f7f6f2,#181b22);
+  --panel:light-dark(#ffffff,#20242d);
+  --soft:light-dark(#eceae3,#1e222a);
   --ink:light-dark(#111318,#eef0f4);
   --mute:light-dark(#555b66,#a7adb8);
   --line:light-dark(#dcd9d0,#2a2f39);
