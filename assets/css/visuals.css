@@ -430,4 +430,4 @@
 @keyframes untangle-spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.untangle .ring{animation:none}.untangle .pulse{display:none}}
 @media(max-width:900px){.hero-home .wrap{grid-template-columns:minmax(0,1fr)}.hero-untangle{margin-top:12px}.untangle.v{max-height:none}}
-.untangle.v .ot{font-size:26px}
+.untangle.v .ot{font-size:20px}
