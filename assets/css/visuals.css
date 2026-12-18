@@ -410,7 +410,9 @@
 .brand-txt small{font:600 11px/1.2 var(--body);opacity:.7;margin-top:4px;letter-spacing:.01em}
 @media(max-width:420px){.brand-txt small{display:none}}
 /* hero: untangle (vendor sprawl in, AI in every line out) */
-.hero-untangle{max-width:680px;justify-self:end;width:100%}
+.hero-home .wrap{grid-template-columns:minmax(0,1fr) minmax(0,.9fr)}
+.hero-untangle{width:100%}
+.untangle.v{max-height:760px;margin:0 auto}
 .untangle{width:100%;height:auto;display:block;overflow:visible}
 .untangle text{font-family:Inter,sans-serif}
 .untangle .v rect{fill:#22262f;stroke:#ffffff26}.untangle .v text{fill:#c9ceda;font:600 20px Inter,sans-serif;text-anchor:middle}
@@ -427,4 +429,5 @@
 .untangle .cap{fill:#8b93a8;font:600 20px Inter,sans-serif}.untangle .ai-cap{fill:#cdbfff}
 @keyframes untangle-spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.untangle .ring{animation:none}.untangle .pulse{display:none}}
-@media(max-width:900px){.hero-untangle{justify-self:center;margin-top:12px}}
+@media(max-width:900px){.hero-home .wrap{grid-template-columns:minmax(0,1fr)}.hero-untangle{margin-top:12px}.untangle.v{max-height:none}}
+.untangle.v .ot{font-size:26px}
