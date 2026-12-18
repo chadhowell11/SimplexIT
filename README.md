@@ -12,7 +12,7 @@ python3 -m http.server 8000
 
 | File | Page |
 | --- | --- |
-| `index.html` | Home: hero, problem, services, workstreams, portfolio, free first look, journey, retainer |
+| `index.html` | Home: hero, strategy vs. prompt, services, platforms, first look, path |
 | `services.html` | Each service line in detail, with "where AI comes in" |
 | `ai.html` | AI training, consulting and the AI tools SimplexIT builds |
 | `work.html` | Products and client sites, filterable, plus markets served |
@@ -25,7 +25,10 @@ Shared styles are in `assets/css/site.css` and small behaviors (mobile menu, wor
 
 - Portfolio screenshots in `assets/img/work/` were captured December 2026. Refresh them as the sites change.
 - The contact form opens the visitor's email app. Connect a form service (Formspree, Netlify Forms, or the SimplexIT CRM) to capture leads directly.
-- Personalize the About page bio and add a headshot.
 - Add analytics and a Google Business Profile link.
 
-Deploys as-is to GitHub Pages, Netlify, Cloudflare Pages or any static host.
+## Hosting
+
+Live at https://simplexit.ai, hosted on Render as a Static Site: branch `main`, no build command, publish directory `.` (repo root). Auto-deploy is on, so every merge to `main` goes live.
+
+Canonical, Open Graph and sitemap URLs point to `https://simplexit.ai/`. If the domain changes, update those meta tags, `sitemap.xml` and `robots.txt`.
