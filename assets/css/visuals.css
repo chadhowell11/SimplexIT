@@ -141,9 +141,14 @@
 @media(max-width:1100px){.wsx-facts{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:820px){
   .wsx{grid-template-columns:minmax(0,1fr)}
-  .wsx-tabs{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
-  .wsx-tab{flex:none;width:auto;scroll-snap-align:start}
-  .wsx-tab span{display:none}
+  /* mobile: stacked accordion, each panel opens under its own tab */
+  .wsx-tabs{flex-direction:column;gap:8px}
+  .wsx-tab{border-color:#ffffff1f;background:#ffffff08;position:relative;padding-right:44px}
+  .wsx-tab::after{content:"";position:absolute;right:18px;top:50%;width:9px;height:9px;border-right:2px solid #8ea6ff;border-bottom:2px solid #8ea6ff;transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+  .wsx-tab[aria-selected=true]::after{transform:translateY(-30%) rotate(-135deg)}
+  .wsx-tab span{font-size:13px}
+  .wsx-tabs .wsx-panel{padding:6px 4px 22px}
+  .wsx-tabs .wsx-panel h3,.wsx-tabs .wsx-fact:first-child{display:none}
 }
 
 /* ---------- platforms ---------- */
