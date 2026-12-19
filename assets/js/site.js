@@ -28,14 +28,24 @@
   // On phones, move each panel directly under its tab (accordion); back on desktop
   const wsxHome = document.querySelector('.wsx > div:last-child');
   const mq = window.matchMedia('(max-width: 820px)');
-  const place = () => tabs.forEach(t => {
-    const p = document.getElementById(t.getAttribute('aria-controls'));
-    if (mq.matches) t.after(p); else wsxHome.appendChild(p);
-  });
+  const place = () => {
+    tabs.forEach(t => {
+      const p = document.getElementById(t.getAttribute('aria-controls'));
+      if (mq.matches) t.after(p); else wsxHome.appendChild(p);
+    });
+    // desktop always shows one panel
+    if (!mq.matches && !tabs.some(t => t.getAttribute('aria-selected') === 'true')) pick(tabs[0]);
+  };
   if (tabs.length && wsxHome) { place(); mq.addEventListener('change', place); }
   tabs.forEach((t, i) => {
     t.addEventListener('click', () => {
       const was = t.getAttribute('aria-selected') === 'true';
+      if (mq.matches && was) {
+        // phones: tapping the open row collapses it
+        t.setAttribute('aria-selected', 'false');
+        document.getElementById(t.getAttribute('aria-controls')).hidden = true;
+        return;
+      }
       pick(t);
       if (mq.matches && !was) t.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     });
