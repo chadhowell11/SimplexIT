@@ -25,8 +25,20 @@
       document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
     });
   };
+  // On phones, move each panel directly under its tab (accordion); back on desktop
+  const wsxHome = document.querySelector('.wsx > div:last-child');
+  const mq = window.matchMedia('(max-width: 820px)');
+  const place = () => tabs.forEach(t => {
+    const p = document.getElementById(t.getAttribute('aria-controls'));
+    if (mq.matches) t.after(p); else wsxHome.appendChild(p);
+  });
+  if (tabs.length && wsxHome) { place(); mq.addEventListener('change', place); }
   tabs.forEach((t, i) => {
-    t.addEventListener('click', () => pick(t));
+    t.addEventListener('click', () => {
+      const was = t.getAttribute('aria-selected') === 'true';
+      pick(t);
+      if (mq.matches && !was) t.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    });
     t.addEventListener('keydown', e => {
       const d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
       if (!d) return;
