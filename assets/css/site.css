@@ -264,3 +264,19 @@ legend{font:600 14.5px var(--head);margin-bottom:8px;padding:0}
 .page-hero .wrap.split{display:grid}
 .mock.shot{background:#1b1f27;color:#fff}
 .mock.shot img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top}
+
+.site-foot .legal-links{display:flex;flex-wrap:wrap;gap:4px 20px}
+
+/* legal pages: a section list beside the text; the text fills its column */
+.doc{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;padding-top:clamp(40px,5vw,64px);padding-bottom:clamp(56px,7vw,96px)}
+.doc-toc{position:sticky;top:96px}
+.doc-toc h2{font-size:15px;margin-bottom:10px}
+.doc-toc ul{list-style:none;margin:0;padding:0}
+.doc-toc a{display:block;padding:7px 0;color:var(--mute);text-decoration:none;font-size:15px}
+.doc-toc a:hover{color:var(--accent-ink)}
+.doc-body section{padding:0 0 28px}
+.doc-body h2{font-size:clamp(22px,2.2vw,27px);line-height:1.2}
+.doc-body p,.doc-hero p{max-width:none}
+.doc-body ul,.doc-body ol{margin:0 0 1em;padding-left:22px}
+.doc-body li{margin-bottom:6px}
+@media(max-width:800px){.doc{grid-template-columns:minmax(0,1fr)}.doc-toc{position:static;padding:18px 20px 12px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius)}}
