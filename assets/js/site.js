@@ -82,8 +82,8 @@
         'Website: ' + (d.get('website') || ''), 'Interested in: ' + d.getAll('services').join(', '),
         'Heard about SimplexIT: ' + (d.get('source') || ''), '', d.get('message') || ''
       ];
-      const href = 'mailto:chadhowell11@gmail.com?subject=' + encodeURIComponent('First look request: ' + (d.get('business') || d.get('name'))) + '&body=' + encodeURIComponent(lines.join('\n'));
-      note.textContent = 'Thanks! Your email app should open with your note ready to send. If it doesn\'t, email chadhowell11@gmail.com or call 985-373-5409.';
+      const href = 'mailto:chadhowell11@simplexit.ai?subject=' + encodeURIComponent('First look request: ' + (d.get('business') || d.get('name'))) + '&body=' + encodeURIComponent(lines.join('\n'));
+      note.textContent = 'Thanks! Your email app should open with your note ready to send. If it doesn\'t, email chadhowell11@simplexit.ai or call 985-373-5409.';
       note.classList.add('show');
       location.href = href;
     });

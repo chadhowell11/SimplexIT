@@ -18,6 +18,7 @@ python3 -m http.server 8000
 | `work.html` | Products and client sites, filterable, plus markets served |
 | `about.html` | Founder, promises, next steps |
 | `contact.html` | Contact details and first-look request form |
+| `privacy.html`, `terms.html`, `data-deletion.html` | Legal pages; the SimplexIT Meta app links to them, so keep their addresses |
 
 Shared styles are in `assets/css/site.css` and small behaviors (mobile menu, work filter, contact form) in `assets/js/site.js`.
 
